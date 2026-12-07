@@ -38,7 +38,7 @@ yarn-error.log*
 !/.env.example
 arch.md
 # Working copy from seed enrichment. The seed reads data/startups.json.
-/data/startups_enriched.json
+
 # vercel
 .vercel
 # typescript
