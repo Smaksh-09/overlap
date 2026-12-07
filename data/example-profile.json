@@ -1,0 +1,60 @@
+{
+  "displayName": "Mira Shah",
+  "headline": "Backend engineering student",
+  "bio": "I build tools that help small teams understand operational data.",
+  "skills": [
+    "TypeScript",
+    "PostgreSQL",
+    "Python"
+  ],
+  "interests": [
+    "Developer tools",
+    "Data infrastructure"
+  ],
+  "links": [],
+  "education": [
+    {
+      "institution": "Example Institute of Technology",
+      "degree": "B.Tech",
+      "field": "Computer Science",
+      "graduationYear": 2027
+    }
+  ],
+  "experience": [],
+  "projects": [
+    {
+      "name": "Query Notebook",
+      "description": "Built a notebook for exploring read-only SQL queries.",
+      "technologies": [
+        "PostgreSQL",
+        "TypeScript"
+      ],
+      "achievements": [
+        "Added query history and CSV export."
+      ]
+    }
+  ],
+  "preferences": {
+    "roles": [
+      "Backend engineer"
+    ],
+    "engagementTypes": [
+      "internship"
+    ],
+    "countries": [
+      "India"
+    ],
+    "industries": [
+      "developer-tools"
+    ],
+    "workModes": [
+      "REMOTE",
+      "HYBRID"
+    ],
+    "preferredStages": [],
+    "preferredTeamSizes": [],
+    "strictCountry": false,
+    "strictWorkMode": false,
+    "excludeContacted": false
+  }
+}
